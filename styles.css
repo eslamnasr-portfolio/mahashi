@@ -537,7 +537,7 @@ html[dir="ltr"] .rtlfix{direction:ltr}
 /* ---------- photo logo ---------- */
 .brandplate{
   width:44px;height:44px;border-radius:50%;object-fit:cover;flex-shrink:0;
-  box-shadow:0 0 0 2px var(--surface),0 0 0 3px var(--line2);
+  box-shadow:0 0 0 1px rgba(0,0,0,.07);background:#fff;
 }
 .brandtext b{font-family:'Cairo',var(--serif);font-weight:900;letter-spacing:-.3px}
 .brandtext i{font-family:var(--sans)}

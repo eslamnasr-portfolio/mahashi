@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>خليها محاشي | محاشي بيتي على أصوله</title>
+<meta name="description" content="خليها محاشي — متجر محاشي بيتي: ورق عنب، كرنب، باذنجان، فلفل، كوسة، مع حلويات ومشروبات. طلب على واتساب وتوصيل في نفس اليوم. نسخة تجريبية للعرض.">
+<meta name="theme-color" content="#fbf7f0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<div class="demobar">
+  <span data-i18n="demo1">نسخة تجريبية للعرض</span> · <b data-i18n="demo2">مفيش بيع ولا دفع فعلي</b> · <span data-i18n="demo3">الطلب بيتبعت على واتساب للتجربة بس</span>
+</div>
+
+<header class="sitehead">
+  <div class="wrap headinner">
+    <a href="#/" class="brand" aria-label="خليها محاشي">
+      <span class="brandmark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8 21h24a12 12 0 0 1-12 12A12 12 0 0 1 8 21Z"/>
+          <path d="M6 21h28"/>
+          <path d="M15 15c0-2 2-2 2-4s-2-2-2-4"/>
+          <path d="M21 15c0-2 2-2 2-4s-2-2-2-4"/>
+          <path d="M27 15c0-2 2-2 2-4s-2-2-2-4"/>
+        </svg>
+      </span>
+      <span class="brandtext">
+        <b data-i18n="brand">خليها محاشي</b>
+        <i data-i18n="tagline">محاشي بيتي على أصوله</i>
+      </span>
+    </a>
+
+    <nav class="hnav" aria-label="أقسام الموقع">
+      <a href="#/" data-i18n="nav.home">الرئيسية</a>
+      <a href="#/shop" data-i18n="nav.menu">المنيو</a>
+      <a href="#/shop?cat=offers" data-i18n="nav.offers">العروض</a>
+      <a href="#/about" data-i18n="nav.about">حكايتنا</a>
+      <a href="#/contact" data-i18n="nav.contact">تواصل معانا</a>
+    </nav>
+
+    <div class="hact">
+      <div class="lang" id="langSwitch" role="group" aria-label="Language">
+        <button type="button" data-lang="ar" aria-pressed="true">ع</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme" id="themeBtn" aria-label="تبديل الوضع الليلي" aria-pressed="false" title="الوضع الليلي">
+        <span id="themeIc" aria-hidden="true"></span>
+      </button>
+      <a class="cartbtn" href="#/cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2.2l2.6 11.4h10.1l2.1-8.2H6.2"/><circle cx="9.5" cy="19.3" r="1.5"/><circle cx="17.6" cy="19.3" r="1.5"/></svg>
+        <span class="cb-label" data-i18n="cart">السلة</span><span class="cb-count" id="cartBadgeTop">0</span>
+      </a>
+      <button class="iconbtn menubtn" id="openMenu" aria-label="القائمة" aria-controls="sideMenu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<a class="fab" href="#/cart" id="fab" aria-label="سلة المشتريات">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2.2l2.6 11.4h10.1l2.1-8.2H6.2"/><circle cx="9.5" cy="19.3" r="1.5"/><circle cx="17.6" cy="19.3" r="1.5"/></svg>
+  <span class="b2 zero" id="cartBadge">0</span>
+</a>
+
+<aside class="sidemenu" id="sideMenu" aria-label="قائمة التنقل" aria-hidden="true">
+  <div class="smhead">
+    <span class="brandtext"><b data-i18n="brand">خليها محاشي</b><i data-i18n="tagline">محاشي بيتي على أصوله</i></span>
+    <button class="iconbtn" id="closeMenu" aria-label="إغلاق القائمة">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="smlist">
+    <div class="smlabel" data-i18n="menu.sections">الأقسام</div>
+    <a class="smitem" href="#/shop" data-menu-close><span data-i18n="shop.all">كل المنتجات</span><span class="arw">←</span></a>
+    <a class="smitem" href="#/shop?cat=mahshi" data-menu-close><span data-i18n="cat.mahshi">محاشي</span><span class="arw">←</span></a>
+    <a class="smitem" href="#/shop?cat=sweets" data-menu-close><span data-i18n="cat.sweets">حلويات</span><span class="arw">←</span></a>
+    <a class="smitem" href="#/shop?cat=drinks" data-menu-close><span data-i18n="cat.drinks">مشروبات</span><span class="arw">←</span></a>
+    <a class="smitem" href="#/shop?cat=offers" data-menu-close><span data-i18n="cat.offers">عروض</span><span class="arw">←</span></a>
+    <div class="smlabel" data-i18n="menu.store">المتجر</div>
+    <a class="smitem" href="#/cart" data-menu-close><span data-i18n="cart">السلة</span><span class="smcount" id="menuCartCount">0</span></a>
+    <a class="smitem" href="#/about" data-menu-close><span data-i18n="nav.about">حكايتنا</span><span class="arw">←</span></a>
+    <a class="smitem" href="#/contact" data-menu-close><span data-i18n="nav.contact">تواصل معانا</span><span class="arw">←</span></a>
+  </div>
+  <div class="smfoot" data-i18n="menu.foot">توصيل داخل الزقازيق · الدفع كاش عند الاستلام</div>
+</aside>
+
+<div class="scrim" id="scrim" hidden></div>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="sitefoot">
+  <div class="wrap">
+    <div class="ftop">
+      <div class="fbrand">
+        <span class="brandtext big"><b data-i18n="brand">خليها محاشي</b><i data-i18n="tagline">محاشي بيتي على أصوله</i></span>
+        <p class="ftag" data-i18n="foot.tag">طبيخ بيتي بيتعمل كل يوم في مطبخ بيت، بمكونات طازة ومن غير مواد حافظة. بنوصل لحد باب البيت في الزقازيق والمناطق المجاورة.</p>
+        <div class="fdemo" data-i18n="foot.demo">⚠️ الموقع ده نسخة تجريبية للعرض — مفيش بيع ولا دفع فعلي، والطلبات بتوصل على واتساب للتجربة فقط.</div>
+      </div>
+      <div class="fcol">
+        <h4 data-i18n="foot.menu">المنيو</h4>
+        <a href="#/shop?cat=mahshi" data-i18n="cat.mahshi">محاشي</a>
+        <a href="#/shop?cat=sweets" data-i18n="cat.sweets">حلويات</a>
+        <a href="#/shop?cat=drinks" data-i18n="cat.drinks">مشروبات</a>
+        <a href="#/shop?cat=offers" data-i18n="cat.offers">عروض</a>
+      </div>
+      <div class="fcol">
+        <h4 data-i18n="foot.store">المتجر</h4>
+        <a href="#/about" data-i18n="nav.about">حكايتنا</a>
+        <a href="#/contact" data-i18n="nav.contact">تواصل معانا</a>
+        <a href="#/cart" data-i18n="cart">السلة</a>
+      </div>
+      <div class="fcol">
+        <h4 data-i18n="foot.contact">تواصل</h4>
+        <a href="#/contact" id="footWa" data-i18n="foot.wa">واتساب</a>
+        <a href="#/contact" id="footMail" data-i18n="foot.mail">إيميل</a>
+        <span class="fmut" id="footHours"></span>
+      </div>
+    </div>
+
+    <div class="paystrip">
+      <div class="paytitle" data-i18n="pay.title">طرق الدفع</div>
+      <div class="payrow" id="payRow"></div>
+    </div>
+
+    <div class="fbottom">
+      <span>© <span id="year">2026</span> <span data-i18n="brand">خليها محاشي</span> — <span data-i18n="foot.demoShort">نسخة تجريبية</span></span>
+      <span data-i18n="foot.bottom2">الأسعار بالجنيه المصري · الدفع كاش عند الاستلام</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js" defer></script>
+</body>
+</html>

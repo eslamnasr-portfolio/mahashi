@@ -62,7 +62,7 @@ input,textarea,select{font-family:inherit}
   border-bottom:1px solid var(--line);
 }
 .headinner{display:flex;align-items:center;gap:18px;min-height:66px}
-.brand{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.brand{display:flex;align-items:center;gap:9px;flex-shrink:0}
 .brandmark{
   display:none;
   width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;
@@ -70,8 +70,8 @@ input,textarea,select{font-family:inherit}
 }
 .brandmark svg{width:24px;height:24px}
 .brandtext{display:flex;flex-direction:column;line-height:1.25}
-.brandtext b{font-family:var(--serif);font-size:20px;font-weight:700;letter-spacing:0}
-.brandtext i{font-style:normal;font-size:10.5px;color:var(--muted);letter-spacing:.3px}
+.brandtext b{font-family:var(--serif);font-size:17px;font-weight:700;letter-spacing:0}
+.brandtext i{font-style:normal;font-size:9.5px;color:var(--muted);letter-spacing:.2px}
 .brandtext.big b{font-size:22px}
 
 .hnav{display:none;flex:1;justify-content:center;gap:26px;font-size:14.5px;color:var(--ink2)}
@@ -424,7 +424,7 @@ html[data-theme="dark"] .field .err{color:#ff9a8a}
 /* ---------- footer ---------- */
 .sitefoot{border-top:1px solid var(--line);background:var(--tile);margin-top:50px;padding:34px 0 22px}
 .ftop{display:grid;gap:26px}
-.fbrand .brandtext b{font-size:20px}
+.fbrand .brandtext b{font-size:18px}
 .ftag{font-size:13px;color:var(--ink2);line-height:1.9;margin:12px 0 0;max-width:44ch}
 .fdemo{
   margin-top:14px;font-size:12px;line-height:1.8;color:var(--ink2);
@@ -536,13 +536,13 @@ html[dir="ltr"] .rtlfix{direction:ltr}
 
 /* ---------- photo logo ---------- */
 .brandplate{
-  width:44px;height:44px;border-radius:50%;object-fit:cover;flex-shrink:0;
+  width:54px;height:54px;border-radius:50%;object-fit:cover;flex-shrink:0;
   box-shadow:0 0 0 1px rgba(0,0,0,.07);background:#fff;
 }
 .brandtext b{font-family:'Cairo',var(--serif);font-weight:900;letter-spacing:-.3px}
 .brandtext i{font-family:var(--sans)}
-.fbrand .brandplate{width:56px;height:56px;margin-bottom:10px}
+.fbrand .brandplate{width:64px;height:64px;margin-bottom:10px}
 @media(min-width:900px){
-  .brandplate{width:48px;height:48px}
-  .brandtext b{font-size:22px}
+  .brandplate{width:62px;height:62px}
+  .brandtext b{font-size:18px}
 }

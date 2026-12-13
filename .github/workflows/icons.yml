@@ -1,0 +1,33 @@
+name: Generate PNG icons
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'favicon.svg'
+      - '.github/workflows/icons.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  icons:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install renderer
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq librsvg2-bin
+      - name: Render icons from favicon.svg
+        run: |
+          rsvg-convert -w 64 -h 64 favicon.svg -o favicon-64.png
+          rsvg-convert -w 180 -h 180 favicon.svg -o apple-touch-icon.png
+          rsvg-convert -w 192 -h 192 favicon.svg -o icon-192.png
+          rsvg-convert -w 512 -h 512 favicon.svg -o icon-512.png
+      - name: Commit icons
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add favicon-64.png apple-touch-icon.png icon-192.png icon-512.png
+          git diff --staged --quiet || git commit -m "Generate PNG icons from favicon.svg"
+          git push
